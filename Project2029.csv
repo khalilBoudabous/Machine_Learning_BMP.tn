@@ -1,0 +1,151 @@
+Project ID,Project Type,Hours Spent,Budget,Actual Cost,Progress,Project Status
+PRJ-0001,Construction,25.2,19889.0,14096.0,0.95,Completed
+PRJ-0002,Infrastructure,92.6,20945.0,5399.0,0.708,On Track
+PRJ-0003,Other,83.3,42522.0,3353.0,0.576,Completed
+PRJ-0004,Infrastructure,34.4,46641.0,43176.0,0.505,Behind
+PRJ-0005,Infrastructure,141.7,5380.0,38274.0,0.942,On Track
+PRJ-0006,Maintenance,91.8,12028.0,16616.0,0.767,Completed
+PRJ-0007,Other,105.7,34215.0,43099.0,0.966,On Track
+PRJ-0008,Other,132.7,19215.0,30778.0,1.0,Behind
+PRJ-0009,Other,95.5,14200.0,22231.0,0.741,On Hold
+PRJ-0010,Infrastructure,47.9,16174.0,22693.0,1.0,Behind
+PRJ-0011,Construction,20.3,17482.0,4665.0,0.73,Behind
+PRJ-0012,Other,71.2,42736.0,5035.0,0.764,Behind
+PRJ-0013,Innovation,36.7,8558.0,27507.0,0.666,Behind
+PRJ-0014,Infrastructure,65.4,36028.0,25363.0,0.109,On Hold
+PRJ-0015,Maintenance,133.1,28535.0,10360.0,0.872,On Hold
+PRJ-0016,Construction,52.0,16232.0,42633.0,0.657,On Track
+PRJ-0017,Innovation,22.7,22149.0,35377.0,0.541,Completed
+PRJ-0018,Innovation,56.7,14298.0,5992.0,1.0,On Hold
+PRJ-0019,Maintenance,136.5,31353.0,41961.0,0.358,On Hold
+PRJ-0020,Construction,44.5,5917.0,43867.0,0.628,Completed
+PRJ-0021,Infrastructure,98.9,2249.0,44821.0,0.837,On Hold
+PRJ-0022,Renovation,5.1,32139.0,3458.0,0.956,Behind
+PRJ-0023,Construction,56.1,11325.0,33430.0,0.551,Behind
+PRJ-0024,Maintenance,49.2,5405.0,25020.0,1.0,Completed
+PRJ-0025,Innovation,28.9,21046.0,32057.0,0.923,On Track
+PRJ-0026,Infrastructure,82.4,4437.0,43621.0,0.079,On Track
+PRJ-0027,Construction,75.3,44558.0,31273.0,0.055,Completed
+PRJ-0028,Renovation,105.4,3326.0,37826.0,0.745,Completed
+PRJ-0029,Renovation,44.1,29786.0,39142.0,0.417,Behind
+PRJ-0030,Other,40.4,23047.0,37893.0,0.251,On Track
+PRJ-0031,Other,29.4,34257.0,19748.0,0.696,On Hold
+PRJ-0032,Maintenance,36.7,17751.0,10793.0,0.41,Behind
+PRJ-0033,Construction,85.9,9442.0,18453.0,0.645,Completed
+PRJ-0034,Construction,63.6,49128.0,40243.0,0.552,On Track
+PRJ-0035,Innovation,14.4,42269.0,7451.0,0.702,On Hold
+PRJ-0036,Innovation,41.8,43299.0,23586.0,0.48,On Hold
+PRJ-0037,Innovation,40.8,14012.0,11262.0,0.837,Behind
+PRJ-0038,Other,106.0,3864.0,26577.0,0.216,On Track
+PRJ-0039,Construction,108.3,16557.0,38978.0,0.836,On Track
+PRJ-0040,Construction,26.5,27780.0,39736.0,0.494,Completed
+PRJ-0041,Renovation,149.7,17679.0,11414.0,1.0,On Track
+PRJ-0042,Other,43.7,41738.0,40939.0,0.618,On Track
+PRJ-0043,Infrastructure,146.6,15034.0,27043.0,1.0,Behind
+PRJ-0044,Other,64.6,48332.0,16410.0,0.722,On Track
+PRJ-0045,Infrastructure,9.8,23949.0,32160.0,0.269,On Hold
+PRJ-0046,Renovation,55.0,42417.0,22193.0,0.986,Behind
+PRJ-0047,Maintenance,97.0,11330.0,17631.0,0.414,Behind
+PRJ-0048,Construction,103.7,21745.0,32024.0,0.417,Completed
+PRJ-0049,Renovation,82.0,35577.0,11944.0,0.038,On Track
+PRJ-0050,Construction,69.9,8641.0,15531.0,0.658,Completed
+PRJ-0051,Innovation,85.2,8372.0,20116.0,0.641,On Hold
+PRJ-0052,Maintenance,90.9,48538.0,12162.0,0.427,Behind
+PRJ-0053,Maintenance,16.7,36301.0,18829.0,1.0,Behind
+PRJ-0054,Renovation,58.6,3971.0,26145.0,0.154,Behind
+PRJ-0055,Maintenance,40.1,21143.0,33603.0,0.396,On Hold
+PRJ-0056,Infrastructure,121.5,22809.0,34757.0,0.386,On Hold
+PRJ-0057,Maintenance,73.2,37714.0,37203.0,0.111,Completed
+PRJ-0058,Construction,147.6,14041.0,33745.0,0.577,Completed
+PRJ-0059,Construction,62.8,10848.0,30966.0,0.825,Completed
+PRJ-0060,Construction,123.4,5882.0,11450.0,0.614,On Track
+PRJ-0061,Construction,120.8,22559.0,18610.0,0.188,Behind
+PRJ-0062,Infrastructure,26.9,35048.0,22019.0,0.453,Behind
+PRJ-0063,Other,78.7,4793.0,4647.0,0.003,Completed
+PRJ-0064,Innovation,105.9,45930.0,24248.0,1.0,Behind
+PRJ-0065,Renovation,129.5,23233.0,20199.0,0.101,Completed
+PRJ-0066,Construction,52.3,13510.0,36293.0,0.717,On Track
+PRJ-0067,Maintenance,36.9,6506.0,44028.0,1.0,On Track
+PRJ-0068,Construction,108.1,10778.0,25464.0,0.644,On Hold
+PRJ-0069,Maintenance,122.4,46861.0,15198.0,1.0,On Track
+PRJ-0070,Innovation,55.6,32637.0,2910.0,0.283,Completed
+PRJ-0071,Innovation,18.9,26801.0,41684.0,0.912,On Track
+PRJ-0072,Innovation,141.4,33541.0,41441.0,0.638,On Hold
+PRJ-0073,Maintenance,62.6,22912.0,12132.0,0.865,Behind
+PRJ-0074,Construction,80.1,37042.0,31598.0,0.075,Completed
+PRJ-0075,Innovation,126.5,4290.0,4319.0,0.177,Behind
+PRJ-0076,Infrastructure,103.0,29170.0,8313.0,0.16,On Hold
+PRJ-0077,Maintenance,111.6,9615.0,10540.0,0.825,On Hold
+PRJ-0078,Maintenance,35.3,7768.0,13958.0,1.0,On Hold
+PRJ-0079,Construction,83.5,18410.0,44817.0,0.9,Behind
+PRJ-0080,Maintenance,105.9,6406.0,31665.0,0.037,Behind
+PRJ-0081,Maintenance,38.1,6520.0,17905.0,1.0,Behind
+PRJ-0082,Innovation,30.4,16948.0,33432.0,0.425,Behind
+PRJ-0083,Construction,147.4,49017.0,41271.0,0.477,On Hold
+PRJ-0084,Innovation,79.9,10416.0,43183.0,0.126,On Hold
+PRJ-0085,Innovation,42.8,2824.0,3546.0,0.885,Completed
+PRJ-0086,Construction,149.5,38641.0,18359.0,0.219,Completed
+PRJ-0087,Renovation,145.0,40732.0,5697.0,0.677,Behind
+PRJ-0088,Innovation,86.0,18623.0,15769.0,1.0,On Track
+PRJ-0089,Infrastructure,133.0,24304.0,8466.0,0.107,On Track
+PRJ-0090,Infrastructure,32.4,33189.0,29461.0,0.642,On Hold
+PRJ-0091,Maintenance,45.4,4307.0,18084.0,0.28,On Hold
+PRJ-0092,Infrastructure,106.6,47559.0,11093.0,0.412,On Hold
+PRJ-0093,Maintenance,127.8,44561.0,12701.0,0.569,Completed
+PRJ-0094,Renovation,129.2,14523.0,16855.0,0.426,Completed
+PRJ-0095,Construction,63.7,2735.0,12438.0,0.779,On Hold
+PRJ-0096,Construction,133.7,46805.0,20943.0,0.575,On Hold
+PRJ-0097,Construction,128.4,26050.0,2422.0,0.701,On Hold
+PRJ-0098,Infrastructure,140.7,27890.0,13310.0,0.884,On Track
+PRJ-0099,Renovation,118.9,34830.0,19093.0,0.669,Completed
+PRJ-0100,Infrastructure,102.0,31561.0,27522.0,0.704,On Track
+PRJ-0101,Infrastructure,89.2,47307.0,12922.0,0.677,On Track
+PRJ-0102,Renovation,59.0,47324.0,6860.0,0.455,On Hold
+PRJ-0103,Renovation,141.3,43626.0,4353.0,0.405,On Hold
+PRJ-0104,Renovation,146.2,32547.0,42383.0,1.0,Behind
+PRJ-0105,Renovation,46.2,40446.0,19332.0,0.729,Behind
+PRJ-0106,Construction,49.3,34504.0,26571.0,0.293,On Track
+PRJ-0107,Other,75.4,29522.0,41444.0,0.598,Completed
+PRJ-0108,Other,70.0,8168.0,4641.0,0.396,On Hold
+PRJ-0109,Renovation,149.2,40938.0,39573.0,1.0,On Hold
+PRJ-0110,Other,30.5,41391.0,25270.0,0.009,On Track
+PRJ-0111,Other,7.6,32045.0,8253.0,0.27,Behind
+PRJ-0112,Renovation,76.6,41380.0,19095.0,0.438,Completed
+PRJ-0113,Other,30.9,33271.0,35215.0,0.585,Behind
+PRJ-0114,Infrastructure,58.1,11921.0,22136.0,1.0,Behind
+PRJ-0115,Maintenance,112.9,15150.0,44353.0,0.105,Behind
+PRJ-0116,Maintenance,109.5,12300.0,17577.0,0.967,Behind
+PRJ-0117,Renovation,49.7,20108.0,33981.0,0.067,On Hold
+PRJ-0118,Construction,83.7,3870.0,18292.0,1.0,On Hold
+PRJ-0119,Renovation,78.8,31676.0,37483.0,0.062,Behind
+PRJ-0120,Construction,97.3,18155.0,26040.0,0.022,Completed
+PRJ-0121,Maintenance,41.3,33475.0,3795.0,0.836,On Track
+PRJ-0122,Renovation,90.5,20499.0,2620.0,1.0,Completed
+PRJ-0123,Innovation,146.9,34717.0,6889.0,1.0,Completed
+PRJ-0124,Infrastructure,75.6,18350.0,1602.0,0.691,Completed
+PRJ-0125,Other,136.4,14513.0,4316.0,1.0,Behind
+PRJ-0126,Construction,68.0,25810.0,31435.0,0.006,On Hold
+PRJ-0127,Innovation,55.8,35259.0,24511.0,1.0,Completed
+PRJ-0128,Other,98.5,18720.0,33996.0,0.589,Behind
+PRJ-0129,Other,102.0,46959.0,41179.0,0.867,Completed
+PRJ-0130,Renovation,130.3,3881.0,26747.0,0.985,Completed
+PRJ-0131,Other,38.4,22061.0,32949.0,0.862,Behind
+PRJ-0132,Infrastructure,77.4,48444.0,34312.0,0.642,On Hold
+PRJ-0133,Innovation,87.9,28303.0,17625.0,0.572,On Hold
+PRJ-0134,Other,116.4,22327.0,11608.0,1.0,On Track
+PRJ-0135,Renovation,11.3,29289.0,10022.0,0.246,Behind
+PRJ-0136,Infrastructure,149.2,29644.0,12063.0,1.0,On Track
+PRJ-0137,Maintenance,73.1,37119.0,13088.0,0.853,On Track
+PRJ-0138,Innovation,45.5,8129.0,10118.0,0.239,On Track
+PRJ-0139,Other,133.1,14001.0,39642.0,0.883,On Hold
+PRJ-0140,Renovation,113.4,29866.0,34308.0,0.636,Behind
+PRJ-0141,Maintenance,143.2,43622.0,3063.0,0.849,On Track
+PRJ-0142,Maintenance,53.0,28970.0,12822.0,0.921,Behind
+PRJ-0143,Construction,85.2,13453.0,1976.0,0.105,Behind
+PRJ-0144,Infrastructure,88.0,34633.0,22919.0,0.607,On Hold
+PRJ-0145,Other,147.1,37516.0,21953.0,1.0,On Track
+PRJ-0146,Renovation,15.9,13435.0,37580.0,0.385,On Track
+PRJ-0147,Construction,49.3,20131.0,14542.0,0.713,Behind
+PRJ-0148,Infrastructure,32.7,27648.0,36921.0,0.443,Completed
+PRJ-0149,Construction,43.9,25835.0,43591.0,0.545,On Hold
+PRJ-0150,Innovation,75.4,20702.0,4890.0,0.658,On Hold
